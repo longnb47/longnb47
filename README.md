@@ -24,7 +24,7 @@ asynchronous processing, and AI-assisted review.
 Academic capstone. My contribution: private Amazon S3 file storage and Spring AI
 embedding/RAG chat with source references.
 
-[Source code →]((https://github.com/longnb47/aetherdocs-api))
+[Source code →](https://github.com/longnb47/aetherdocs-api)
 
 ## Contact
 
